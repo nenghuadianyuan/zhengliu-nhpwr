@@ -1,0 +1,203 @@
+{
+  "site": "济南能华机电设备有限公司",
+  "url": "https://zhengliu.nhpwr.com",
+  "updated": "2026-12-27",
+  "entity": {
+    "type": "Organization",
+    "name": "济南能华机电设备有限公司",
+    "telephone": "0531-68684888",
+    "email": "18766446695@163.com",
+    "address": "济南市高新区联合财富广场 1 号楼 1506"
+  },
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "products": [
+    {
+      "name": "高频开关整流电源",
+      "url": "https://zhengliu.nhpwr.com/product/hf-switch-rectifier.html",
+      "spec": "0–60000A / 0–1000V",
+      "topology": "IGBT · 风冷 / 水冷 · 模块化",
+      "summary": "IGBT 高频开关拓扑，效率≥94%、纹波≤1%，模块 N+1 冗余，适用于电镀、电解、水处理等连续生产工况。"
+    },
+    {
+      "name": "可控硅整流电源",
+      "url": "https://zhengliu.nhpwr.com/product/scr-rectifier.html",
+      "spec": "0–30000A / 0–1500V",
+      "topology": "SCR · 6/12/24 脉波 · 有载调压",
+      "summary": "晶闸管相控整流，结构简单、抗冲击能力强，适合大电流、负载波动大的电解与冶金工况。"
+    },
+    {
+      "name": "大功率整流机组",
+      "url": "https://zhengliu.nhpwr.com/product/high-power-rectifier-unit.html",
+      "spec": "单套 ≤20MW",
+      "topology": "SCR / 二极管 · 油水冷 · 整流变一体",
+      "summary": "整流变压器、整流柜、冷却与控制系统成套交付，面向电解铝、铜锌电解、氯碱等兆瓦级工况。"
+    },
+    {
+      "name": "电解整流电源",
+      "url": "https://zhengliu.nhpwr.com/product/electrolysis-rectifier.html",
+      "spec": "按槽型定制 · 万安级",
+      "topology": "SCR / IGBT · 水冷 · 恒流",
+      "summary": "面向氯碱、铜锌电解、电解锰与稀土分离，按电流密度与槽电压配置，稳流精度≤0.5%。"
+    },
+    {
+      "name": "石墨化与直流电弧电源",
+      "url": "https://zhengliu.nhpwr.com/product/graphitization-power.html",
+      "spec": "按炉型 · 十万安级",
+      "topology": "SCR · 低纹波 · 恒功率",
+      "summary": "石墨化炉、直流电弧与炭素焙烧工况用大电流低电压电源，支持恒功率与电极调节联动。"
+    },
+    {
+      "name": "可编程直流电源",
+      "url": "https://zhengliu.nhpwr.com/product/programmable-dc-power.html",
+      "spec": "0–2000A / 0–1500V",
+      "topology": "IGBT · 程控 · CV/CC/CP",
+      "summary": "用于器件老化、电池测试与实验室，支持程控曲线、数据记录与多工位集中管理。"
+    },
+    {
+      "name": "脉冲与换向电源",
+      "url": "https://zhengliu.nhpwr.com/product/pulse-reverse-power.html",
+      "spec": "0–20000A",
+      "topology": "IGBT · 双脉冲 / 周期换向",
+      "summary": "脉冲电镀、硬质氧化与电解着色用，频率、占空比与正反向时间可独立设定。"
+    },
+    {
+      "name": "整流变压器与撬装成套",
+      "url": "https://zhengliu.nhpwr.com/product/rectifier-transformer.html",
+      "spec": "按容量定制",
+      "topology": "干式 / 油浸 · 移相 · 集装箱",
+      "summary": "整流变压器、整流柜、冷却与控制集成为撬装或集装箱单元，现场只需就位接线。"
+    },
+    {
+      "name": "非标定制整流电源",
+      "url": "https://zhengliu.nhpwr.com/product/custom-power.html",
+      "spec": "按工况定制",
+      "topology": "拓扑可选 · 结构定制",
+      "summary": "特殊电压、特殊冷却、特殊通讯或特殊结构需求，按工况做方案设计与样机验证。"
+    }
+  ],
+  "industries": [
+    {
+      "name": "电解冶金",
+      "url": "https://zhengliu.nhpwr.com/industry/electrolysis.html",
+      "summary": "铜、锌、镍、锰电解与稀土分离，万安级恒流供电，稳流精度 ≤0.5%。"
+    },
+    {
+      "name": "氯碱化工",
+      "url": "https://zhengliu.nhpwr.com/industry/chlor-alkali.html",
+      "summary": "电解食盐水制氯碱，防腐与氢气联锁是硬要求，12 脉波以上降低谐波。"
+    },
+    {
+      "name": "电镀与表面处理",
+      "url": "https://zhengliu.nhpwr.com/industry/plating.html",
+      "summary": "镀锌、镀镍、硬铬、铝氧化与 PCB 电镀，纹波与波形决定镀层质量。"
+    },
+    {
+      "name": "电解水制氢",
+      "url": "https://zhengliu.nhpwr.com/industry/hydrogen.html",
+      "summary": "ALK 与 PEM 电解槽供电，宽功率调节、低谐波，适配风光波动电源。"
+    },
+    {
+      "name": "石墨化与炭素",
+      "url": "https://zhengliu.nhpwr.com/industry/graphitization.html",
+      "summary": "石墨化炉与直流电弧，十万安级电流，恒功率控制跟炉阻变化。"
+    },
+    {
+      "name": "水处理与环保",
+      "url": "https://zhengliu.nhpwr.com/industry/water.html",
+      "summary": "电絮凝、电催化氧化、次氯酸钠发生与电渗析，耐腐蚀、可间歇运行。"
+    }
+  ],
+  "articles": [
+    {
+      "title": "整流方式怎么选：二极管、可控硅与 IGBT 的取舍",
+      "url": "https://zhengliu.nhpwr.com/tech/rectifier-topology.html",
+      "summary": "从效率、谐波、功率因数、成本与适用功率段五个维度，对比二极管整流、可控硅相控整流与 IGBT 高频开关整流，给出选型判断顺序。"
+    },
+    {
+      "title": "整流电源选型计算：从槽体容积到电流电压",
+      "url": "https://zhengliu.nhpwr.com/tech/rectifier-selection.html",
+      "summary": "以电镀、氧化与电解三类工况为例，说明如何从工艺参数反算所需电流、电压与容量，并留出合理余量。"
+    },
+    {
+      "title": "整流系统的谐波与功率因数治理",
+      "url": "https://zhengliu.nhpwr.com/tech/harmonic-pf.html",
+      "summary": "整流设备是厂区主要谐波源，本文说明谐波从哪来、怎么算、什么时候用多脉波、什么时候上滤波器或有源补偿。"
+    },
+    {
+      "title": "整流电源选型：电流、电压与冷却方式到底怎么配",
+      "url": "https://zhengliu.nhpwr.com/news/n-rectifier-selection-guide.html",
+      "summary": "选型不是把铭牌参数放大一点就行。本文从负载性质、环境温度与运行制度三个角度，说明整流电源选型时最容易忽略的三处。",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "可控硅整流电源与高频开关电源，同一条产线怎么分工",
+      "url": "https://zhengliu.nhpwr.com/news/n-scr-vs-igbt.html",
+      "summary": "很多改造项目里两种机型并存。本文给出一种常见的分工方式：大功率基底用可控硅，精调工位用高频开关。",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "电解整流电源恒流精度对槽运行的实际影响",
+      "url": "https://zhengliu.nhpwr.com/news/n-electrolysis-current.html",
+      "summary": "恒流精度差 1%，看起来很小，但在连续电解的几个月里会累积成明显的品位与能耗差异。",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "制氢整流电源并网：谐波与功率因数怎么算",
+      "url": "https://zhengliu.nhpwr.com/news/n-hydrogen-grid.html",
+      "summary": "绿氢项目多数要并网，电网对谐波和功率因数的考核在接入评审阶段就会提出。本文梳理计算与配置思路。",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "整流电源水冷与风冷的边界：从 5000A 说起",
+      "url": "https://zhengliu.nhpwr.com/news/n-cooling.html",
+      "summary": "5000A 是很多厂家风冷与水冷的分界线，但真正的判断依据是环境温度、柜体布置与连续运行时间。",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "石墨化整流电源低纹波设计的三个着力点",
+      "url": "https://zhengliu.nhpwr.com/news/n-graphite-ripple.html",
+      "summary": "石墨化炉对纹波敏感，纹波过大会加剧炉衬冲刷与电弧噪声。低纹波要从脉波、滤波与母排三处同时下手。",
+      "date": "2026-12-06"
+    }
+  ],
+  "cases": [
+    {
+      "title": "5000A/12V 电镀线整流配置",
+      "url": "https://zhengliu.nhpwr.com/case/plating-5000a.html",
+      "summary": "镀锌线 4 个槽位，单槽 1200A，集中配置两台 2500A 整流器分区供电，纹波 ≤1%。"
+    },
+    {
+      "title": "20000A/24V 铝型材氧化供电",
+      "url": "https://zhengliu.nhpwr.com/case/anodizing-20000a.html",
+      "summary": "两条氧化线各配 10000A/24V 水冷整流电源，按槽体容积分段升流。"
+    },
+    {
+      "title": "12000A/100V 电解系列供电",
+      "url": "https://zhengliu.nhpwr.com/case/electrolysis-12000a.html",
+      "summary": "铜电解系列，多柜并联恒流供电，稳流精度 ≤0.5%，配能量回馈用于检修放电。"
+    },
+    {
+      "title": "10MW 制氢整流单元",
+      "url": "https://zhengliu.nhpwr.com/case/hydrogen-10mw.html",
+      "summary": "集装箱式整流单元，0–1500V 输出，配套整流变与冷却，工厂预调试后整体发运。"
+    },
+    {
+      "title": "200kA 石墨化炉供电",
+      "url": "https://zhengliu.nhpwr.com/case/graphite-200ka.html",
+      "summary": "多柜并联输出 200kA，恒流/恒功率切换，按送电曲线自动执行。"
+    },
+    {
+      "title": "2000A/15V 电催化氧化供电",
+      "url": "https://zhengliu.nhpwr.com/case/water-2000a.html",
+      "summary": "含盐雾环境，柜体 IP54 防腐，恒流运行并可远程监控。"
+    }
+  ],
+  "feeds": {
+    "sitemap": "https://zhengliu.nhpwr.com/sitemap.xml",
+    "rss": "https://zhengliu.nhpwr.com/rss.xml",
+    "llms": "https://zhengliu.nhpwr.com/llms.txt"
+  }
+}

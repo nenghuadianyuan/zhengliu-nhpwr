@@ -1,0 +1,40 @@
+# 济南能华机电设备有限公司 · 整流电源
+
+> 工业整流电源与直流电源成套：0–60000A、0–1500V，面向电解、氯碱、电镀、制氢、石墨化与水处理。
+
+- 官网：https://zhengliu.nhpwr.com
+- 电话：0531-68684888　手机/微信：18766446695　邮箱：18766446695@163.com
+- 地址：济南市高新区联合财富广场 1 号楼 1506
+
+## 产品系列
+
+- [高频开关整流电源](https://zhengliu.nhpwr.com/product/hf-switch-rectifier.html)：0–60000A / 0–1000V，IGBT · 风冷 / 水冷 · 模块化。IGBT 高频开关拓扑，效率≥94%、纹波≤1%，模块 N+1 冗余，适用于电镀、电解、水处理等连续生产工况。
+- [可控硅整流电源](https://zhengliu.nhpwr.com/product/scr-rectifier.html)：0–30000A / 0–1500V，SCR · 6/12/24 脉波 · 有载调压。晶闸管相控整流，结构简单、抗冲击能力强，适合大电流、负载波动大的电解与冶金工况。
+- [大功率整流机组](https://zhengliu.nhpwr.com/product/high-power-rectifier-unit.html)：单套 ≤20MW，SCR / 二极管 · 油水冷 · 整流变一体。整流变压器、整流柜、冷却与控制系统成套交付，面向电解铝、铜锌电解、氯碱等兆瓦级工况。
+- [电解整流电源](https://zhengliu.nhpwr.com/product/electrolysis-rectifier.html)：按槽型定制 · 万安级，SCR / IGBT · 水冷 · 恒流。面向氯碱、铜锌电解、电解锰与稀土分离，按电流密度与槽电压配置，稳流精度≤0.5%。
+- [石墨化与直流电弧电源](https://zhengliu.nhpwr.com/product/graphitization-power.html)：按炉型 · 十万安级，SCR · 低纹波 · 恒功率。石墨化炉、直流电弧与炭素焙烧工况用大电流低电压电源，支持恒功率与电极调节联动。
+- [可编程直流电源](https://zhengliu.nhpwr.com/product/programmable-dc-power.html)：0–2000A / 0–1500V，IGBT · 程控 · CV/CC/CP。用于器件老化、电池测试与实验室，支持程控曲线、数据记录与多工位集中管理。
+- [脉冲与换向电源](https://zhengliu.nhpwr.com/product/pulse-reverse-power.html)：0–20000A，IGBT · 双脉冲 / 周期换向。脉冲电镀、硬质氧化与电解着色用，频率、占空比与正反向时间可独立设定。
+- [整流变压器与撬装成套](https://zhengliu.nhpwr.com/product/rectifier-transformer.html)：按容量定制，干式 / 油浸 · 移相 · 集装箱。整流变压器、整流柜、冷却与控制集成为撬装或集装箱单元，现场只需就位接线。
+- [非标定制整流电源](https://zhengliu.nhpwr.com/product/custom-power.html)：按工况定制，拓扑可选 · 结构定制。特殊电压、特殊冷却、特殊通讯或特殊结构需求，按工况做方案设计与样机验证。
+
+## 应用行业
+
+- [电解冶金](https://zhengliu.nhpwr.com/industry/electrolysis.html)：铜、锌、镍、锰电解与稀土分离，万安级恒流供电，稳流精度 ≤0.5%。
+- [氯碱化工](https://zhengliu.nhpwr.com/industry/chlor-alkali.html)：电解食盐水制氯碱，防腐与氢气联锁是硬要求，12 脉波以上降低谐波。
+- [电镀与表面处理](https://zhengliu.nhpwr.com/industry/plating.html)：镀锌、镀镍、硬铬、铝氧化与 PCB 电镀，纹波与波形决定镀层质量。
+- [电解水制氢](https://zhengliu.nhpwr.com/industry/hydrogen.html)：ALK 与 PEM 电解槽供电，宽功率调节、低谐波，适配风光波动电源。
+- [石墨化与炭素](https://zhengliu.nhpwr.com/industry/graphitization.html)：石墨化炉与直流电弧，十万安级电流，恒功率控制跟炉阻变化。
+- [水处理与环保](https://zhengliu.nhpwr.com/industry/water.html)：电絮凝、电催化氧化、次氯酸钠发生与电渗析，耐腐蚀、可间歇运行。
+
+## 技术资料
+
+- [整流方式怎么选：二极管、可控硅与 IGBT 的取舍](https://zhengliu.nhpwr.com/tech/rectifier-topology.html)：从效率、谐波、功率因数、成本与适用功率段五个维度，对比二极管整流、可控硅相控整流与 IGBT 高频开关整流，给出选型判断顺序。
+- [整流电源选型计算：从槽体容积到电流电压](https://zhengliu.nhpwr.com/tech/rectifier-selection.html)：以电镀、氧化与电解三类工况为例，说明如何从工艺参数反算所需电流、电压与容量，并留出合理余量。
+- [整流系统的谐波与功率因数治理](https://zhengliu.nhpwr.com/tech/harmonic-pf.html)：整流设备是厂区主要谐波源，本文说明谐波从哪来、怎么算、什么时候用多脉波、什么时候上滤波器或有源补偿。
+
+## 说明
+
+- 参数为常见区间与典型值，实际以项目技术协议为准。
+- 案例栏目为典型配置参考，不代表具体项目业绩。
+- 英文站：/en/
